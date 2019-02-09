@@ -58,7 +58,7 @@
 <br>
 Файл **GRF** не может быть больше **32** кб.
 
-Oops!
+**Oops!**
 <br>
 ![](https://github.com/drilnet/vector-06c-grf2bmp/blob/master/Graphics%20Files%20Vector-06C%20(GRF).gif)
 
