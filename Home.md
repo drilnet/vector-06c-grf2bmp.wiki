@@ -65,6 +65,8 @@
 **Oops!**
 <br>
 ![](https://github.com/drilnet/vector-06c-grf2bmp/blob/master/Graphics%20Files%20Vector-06C%20(GRF).gif)
+<br>
+**XX век**, **90-е года**.
 
 Распаковщик (**ассемблер**):
 
