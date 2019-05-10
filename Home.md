@@ -79,7 +79,7 @@
                                                                ;
     DEPACK:                                                    ; Логическое "И"
             LXI     D,08000H                                   ; Команды: ANA, ANI
-            LXI     H,DATA+010H ; GRF-данные.                  ;
+            LXI     H,DATA+010H ; Начальный адрес GRF-данных.  ;
     ;                                                          ;    0 0 | 0
     LOOP1:                                                     ;    0 1 | 0
             MOV     A,M                                        ;    1 0 | 0
