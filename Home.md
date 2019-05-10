@@ -60,7 +60,7 @@
 <br>
 Это связано с алгоритмом, и архитектурой [Вектор'а-06Ц](https://ru.wikipedia.org/wiki/Вектор-06Ц) ([UKR](https://uk.wikipedia.org/wiki/Вектор-06Ц)).
 <br> 
-С [SPR](https://github.com/drilnet/vector-06c-spr2bmp/wiki) файлом дело обстоит чуть иначе.
+С [SPR](https://github.com/drilnet/vector-06c-spr2bmp/wiki)-файлом дело обстоит чуть иначе.
 
 **Oops!**
 <br>
