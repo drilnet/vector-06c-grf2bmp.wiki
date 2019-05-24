@@ -82,7 +82,7 @@
 
 **Oops!**
 <br>
-![](https://github.com/drilnet/vector-06c-grf2bmp/blob/master/Graphics%20Files%20Vector-06C%20(GRF).gif)
+![](https://github.com/drilnet/vector-06c-grf2bmp/blob/master/GIF%20-%20Bonus/Kharkov%20(People).gif)
 <br>
 **XX век**, **90-е годы**.
 
