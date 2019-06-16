@@ -139,9 +139,9 @@
     EXIT:   RET                                 ;
                                                 ; ---
 
-[Информация об Ассемблере в русской Wiki](https://ru.wikipedia.org/wiki/Ассемблер).
+[Информация об Ассемблере в русской Wiki](https://ru.wikipedia.org/wiki/Ассемблер)
 <br>
-[Информация об Ассемблере в украинской Wiki](https://uk.wikipedia.org/wiki/Асемблер).
+[Информация об Ассемблере в украинской Wiki](https://uk.wikipedia.org/wiki/Асемблер)
 
 **Биты они как искусство - вечны!**
 <br>
@@ -151,14 +151,14 @@
 
 <hr>
 
-Посмотрите ещё это: [Как устроен SPR файл](https://github.com/drilnet/vector-06c-spr2bmp/wiki).
+Посмотрите ещё это: [Как устроен SPR файл](https://github.com/drilnet/vector-06c-spr2bmp/wiki)
 <br>
-И это: [RLE кодирование/декодирование своими руками (VRLE8, VRLE16)](https://github.com/drilnet/rle).
+И это: [RLE кодирование/декодирование своими руками (VRLE8, VRLE16)](https://github.com/drilnet/rle)
 
 Дополнительно посмотрите ещё это:
 <br>
 [RLE кодирование в русской Wiki](https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B4%D0%BB%D0%B8%D0%BD_%D1%81%D0%B5%D1%80%D0%B8%D0%B9),
-[RLE кодирование в украинской Wiki](https://uk.wikipedia.org/wiki/RLE).
+[RLE кодирование в украинской Wiki](https://uk.wikipedia.org/wiki/RLE)
 
 <hr>
 
