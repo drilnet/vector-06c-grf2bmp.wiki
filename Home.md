@@ -76,7 +76,7 @@
 <br>
 **GRF**-файл не может быть больше **32** кб.
 <br>
-Это связано с алгоритмом, и архитектурой [Вектор'а-06Ц](https://ru.wikipedia.org/wiki/Вектор-06Ц) ([UKR](https://uk.wikipedia.org/wiki/Вектор-06Ц)).
+Это связано с алгоритмом, и архитектурой [Вектор'а-06Ц](https://ru.wikipedia.org/wiki/Вектор-06Ц "Вектор-06Ц в Русской Вики") ([UKR](https://uk.wikipedia.org/wiki/Вектор-06Ц "Вектор-06Ц в Украинской Вики")).
 <br> 
 С [SPR](https://github.com/drilnet/vector-06c-spr2bmp/wiki)-файлом дело обстоит чуть иначе.
 
